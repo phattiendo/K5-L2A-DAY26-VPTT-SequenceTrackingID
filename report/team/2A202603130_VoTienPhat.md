@@ -21,7 +21,7 @@
 - **Hiệu chỉnh (frame 0 và 12):** Thống nhất với nhóm quy tắc chỉ gán vật thấy trong ảnh camera, không gán xe đạp dựng không người, phân biệt lớp `Van` cho 2 xe thùng/van trên đường và giữ xe `Van` xanh ở F0 vì đầu xe ở `~38.3 m < 40 m` (chỉ tâm khối là `40.73 m`).
 - **Phase 1 (cuboid):** Xuất bản gốc `nop_bai/p1/goc/1.json` (`73` khối, `commit 49ee715`), sau đó xóa 3 khối Propagate dư ở frame `5–7` (`commit 742cfda`) và bổ sung đủ 2 `Pedestrian` vỉa hè trái (`x ≈ 21–22, y ≈ 8.1 & 8.6`) trên toàn bộ F0–F4 nâng lên `80` khối (`16` khối/frame, khớp 16/16 vật ở frame gối `4`, `0` lỗi hướng/lớp, `commit d693992`).
 - **Kiểm chéo & sửa lỗi:** Kiểm chéo khúc `4–9` của STT `2` (`94` khối, đạt yêu cầu hướng & lớp) và ghi biên bản vào `KIEM_CHEO.md`; phản hồi đầy đủ 2 góp ý từ STT `4`. Chạy `tools/ghep.py` ghép 4 tệp Phase 1 (`350` khối, `34` dòng `khac_biet_p1.csv`), chốt `nop_bai/p1/nhom.json` và push commit `Phase 1` (`7721425`).
-- **Phase 2 (tracking & `gid`):** Cấp loạt `gid` khởi đầu `1..16` cho toàn bộ 16 vật xuất hiện ở khúc `0–4` (`nop_bai/p2/goc/1.json` và `nop_bai/p2/1.json`: `16` Track), đối khớp bàn giao tại frame gối `4` cho STT `2`, chạy `tools/ghep.py --track` ghép toàn nhóm ra `18` Track (`0` lỗi trong `khac_biet_p2.csv`) và kiểm tra `tools/kiem_tra.py --phase 2 --so-nguoi 4` đạt `0 lỗi`.
+- **Phase 2 (tracking & `gid`):** Cấp loạt `gid` khởi đầu `1..16` cho toàn bộ 16 vật xuất hiện ở khúc `0–4` (`nop_bai/p2/goc/1.json` và bản chuẩn hóa kích thước/cao độ `nop_bai/p2/1.json`: `16` Track), đối khớp bàn giao tại frame gối `4` cho STT `2`, chạy `tools/ghep.py --track` ghép toàn nhóm ra `19` Track (`0` lỗi trong `khac_biet_p2.csv`, `dim_spread = 0.0%`) và kiểm tra `tools/kiem_tra.py --phase 2 --so-nguoi 4` đạt `0 lỗi`.
 
 ## 4. Bằng chứng
 

@@ -20,8 +20,8 @@
 
 - **Hiệu chỉnh (frame 0 và 12):** Chủ trì tổng hợp và ghi đủ 6 quyết định chuẩn hóa vào `QUYET_DINH.md` (`commit 31d4cec`), gồm: phân loại 2 xe `Van`, bỏ xe đạp dựng không người, giữ kích thước thật khi `occlusion=2`, bổ sung 2 `Pedestrian` vỉa hè trái, quy tắc `truncated=có` / rời khung ảnh camera, và chuẩn hóa cao độ đáy chạm mặt đường/vỉa hè.
 - **Phase 1 (cuboid):** Hoàn thiện `94` cuboid trên 6 frame `4–9` (`15–16` khối/frame: phát hiện sớm 2 `Pedestrian` vỉa hè trái và xe `Car #3` từ F08, dừng gán đúng frame khi người đi bộ ra khỏi ảnh camera tại F07 và F09), lưu giữ nguyên `nop_bai/p1/goc/2.json` và `nop_bai/p1/2.json`.
-- **Kiểm chéo & sửa lỗi:** Đối khớp với STT `1` tại frame gối `4` (`0` lỗi hướng/lớp, bổ sung 2 `Pedestrian` vỉa hè trái sang `1.json`) và rà soát sai lệch tại frame gối `9` với STT `3` (`2` `Pedestrian` thiếu và `11` khối lệch kích thước `> 15%`).
-- **Phase 2 (tracking & `gid`):** Nhận đủ `16` `gid` (`1..16`) từ STT `1` tại frame `4`, cấp mới `gid=17` (`Car` Mercedes SLK đen) từ F08–F09 (`17` Track trong `nop_bai/p2/goc/2.json` và `nop_bai/p2/2.json`), bàn giao liền mạch `15` `gid` sang STT `3` tại frame gối `9`.
+- **Kiểm chéo & sửa lỗi:** Đối khớp với STT `1` tại frame gối `4` (`0` lỗi hướng/lớp, bổ sung 2 `Pedestrian` vỉa hè trái sang `1.json`), kiểm chéo khúc `9–15` của STT `3` (ghi nhận trong `KIEM_CHEO.md`: thiếu `Van` trắng-đỏ, lệch hướng `Cyclist`, thiếu `gid=9,13` tại F9 và `11` khối lệch kích thước `> 15%`), và phối hợp rà soát chuẩn hóa kích thước/cao độ 19 Track ở Phase 2 (`dim_spread = 0.0%`).
+- **Phase 2 (tracking & `gid`):** Nhận đủ `16` `gid` (`1..16`) từ STT `1` tại frame `4`, cấp mới `gid=17` (`Car` Mercedes SLK đen) từ F08–F09 (`17` Track trong `nop_bai/p2/goc/2.json` và bản chuẩn hóa `nop_bai/p2/2.json`), bàn giao liền mạch `15` `gid` sang STT `3` tại frame gối `9`.
 
 ## 4. Bằng chứng
 

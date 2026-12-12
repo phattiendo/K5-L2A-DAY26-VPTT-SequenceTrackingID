@@ -4,8 +4,8 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 3,Van,xe thung quang cao trang-do giua duong +X,0,24,1
 4,Van,xe van VW xanh duong chay nguoc chieu le trai,0,22,1
 5,Cyclist,nguoi dap xe chay nguoc chieu lan trai,0,13,1
-6,Pedestrian,nam ao den via he trai canh Mercedes den,0,15,1
-7,Pedestrian,nu ao be via he trai canh Mercedes den,0,15,1
+6,Pedestrian,nu ao be via he trai canh Mercedes den,0,18,1
+7,Pedestrian,nam ao den via he trai canh Mercedes den,0,18,1
 8,Pedestrian,nguoi ao trang quan den nhom 5 nguoi phai #1,0,11,1
 9,Pedestrian,nguoi ao khoac den nhom 5 nguoi phai #2,0,9,1
 10,Pedestrian,nguoi toc dai ao nau nhom 5 nguoi phai #3,0,9,1
@@ -16,4 +16,5 @@ gid,lop,mo_ta,frame_dau,frame_cuoi,nguoi_cap
 15,Pedestrian,nam ao den quan short caro giua nhom 3,0,24,1
 16,Pedestrian,nam so mi caro xanh trang ngoai cung nhom 3,0,24,1
 17,Car,Mercedes SLK den do thu 3 le trai (bi che F16-20),8,24,2
-18,Car,hatchback den nho do thu 4 le trai,21,24,4
+18,Car,hatchback den nho do thu 4 le trai,18,24,4
+19,Pedestrian,nguoi di bo ao toi via he phai gan bien bao tram xe buyt H,21,24,4
